@@ -1,16 +1,54 @@
-## Hi there 👋
+# 👋 Hi, I'm Priyanka Barman
 
-<!--
-**Priyanka0723/Priyanka0723** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Data Analyst | Turning Data into Actionable Insights
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+
+* 📊 Passionate about analyzing data and solving real-world problems
+* 📈 Skilled in **Excel, SQL, Power BI & Python**
+* 🔍 Love finding patterns, trends, and insights from raw data
+* 🎯 Actively looking for **Data Analyst opportunities (Fresher)**
+* ⚡ Strong focus on **projects, dashboards & storytelling**
+
+---
+
+## 🛠️ Skills & Tools
+
+💻 **Languages & Tools:**
+
+* Excel (Advanced Formulas, Pivot Tables, Dashboards)
+* SQL (Joins, CTEs, Case Studies)
+* Power BI (DAX, Interactive Dashboards)
+* Python (Pandas, NumPy, Matplotlib)
+
+📊 **Core Skills:**
+
+* Data Cleaning & Transformation
+* Exploratory Data Analysis (EDA)
+* Data Visualization & Storytelling
+* Business Insights & Reporting
+
+---
+
+## 📂 Featured Projects
+
+---
+
+## 📈 What Makes Me Different?
+
+✨ I don’t just learn tools — I solve problems
+✨ I focus on real-world datasets, not just theory
+✨ I believe in consistency, practice & continuous improvement
+
+---
+
+## 📬 Let's Connect
+
+* 💼 LinkedIn: https://www.linkedin.com/in/priyanka0723barman/
+* 📧 Email: priyankaash203@gmail.com
+
+---
+
+⭐ *“Data is not just numbers, it’s a story waiting to be told.”*
