@@ -33,6 +33,13 @@
 ---
 
 ## 📂 Featured Projects
+### 📊 Education Performance Analytics Dashboard
+
+**Power BI | MySQL | Python**
+
+Developed a multi-page analytical dashboard to evaluate education performance across districts. Performed correlation analysis, ranking, and gap analysis to identify key drivers of performance. Delivered insights on retention impact, regional disparities, and gender participation trends.
+
+🔗 View Repository | 📊 Dashboard Screenshots
 
 ---
 
