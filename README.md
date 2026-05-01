@@ -39,7 +39,9 @@
 
 Developed a multi-page analytical dashboard to evaluate education performance across districts. Performed correlation analysis, ranking, and gap analysis to identify key drivers of performance. Delivered insights on retention impact, regional disparities, and gender participation trends.
 
-🔗 View Repository | 📊 Dashboard Screenshots
+🔗 View Repository
+https://github.com/Priyanka0723/WB_School_Analysis.git
+📊 Dashboard Screenshots
 
 ---
 
